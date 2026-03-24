@@ -49,47 +49,41 @@ class MyApp extends StatelessWidget {
                     ),
                     Card(
                       color: Colors.white,
-                      child: Row(
-                        children: <Widget>[
-                          Icon(
-                            Icons.phone,
-                            color: Colors.teal,
+                      margin: const EdgeInsets.symmetric(vertical: 10.0, horizontal: 25.0),
+                      child: ListTile(
+                        leading: Icon(
+                          Icons.phone,
+                          color: Colors.teal,
+                        ),
+                        title: Text(
+                          '+8801902962692',
+                          style: GoogleFonts.roboto(
+                            fontSize: 20.0,
+                            color: Colors.teal.shade900,
+                            letterSpacing: 2.5,
+                            fontWeight: FontWeight.bold,
                           ),
-                          Text(
-                            '+880 1902-962692',
-                            style: GoogleFonts.roboto(
-                              fontSize: 20.0,
-                              color: Colors.teal.shade900,
-                              letterSpacing: 2.5,
-                              fontWeight: FontWeight.bold,
-                            ),
-                          ),
-                        ],
-                      ),
+                        ),
+                      )
                     ),
                     Card(
                       color: Colors.white,
-                      margin: const EdgeInsets.only(top: 10.0),
-                      child: Row(
-                        children: <Widget>[
-                          Icon(
-                            Icons.email,
-                            color: Colors.teal,
+                      margin: const EdgeInsets.symmetric(vertical: 10.0, horizontal: 25.0),
+                      child: ListTile(
+                        leading: Icon(
+                          Icons.email,
+                          color: Colors.teal,
+                        ),
+                        title: Text(
+                          'samiulhasansakib@gmail.com',
+                          style: GoogleFonts.roboto(
+                            fontSize: 20.0,
+                            color: Colors.teal.shade900,
+                            letterSpacing: 2.5,
+                            fontWeight: FontWeight.bold,
                           ),
-                          SizedBox(
-                            width: 10.0,
-                          ),
-                          Text(
-                            'samiulhasansakib@gmail.com',
-                            style: GoogleFonts.roboto(
-                              fontSize: 20.0,
-                              color: Colors.teal.shade900,
-                              letterSpacing: 2.5,
-                              fontWeight: FontWeight.bold,
-                            ),
-                          ),
-                        ],
-                      ),
+                        ),
+                      )
                     ),
 
                   ],
