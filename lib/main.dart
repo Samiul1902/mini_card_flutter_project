@@ -15,77 +15,76 @@ class MyApp extends StatelessWidget {
         backgroundColor: Colors.teal,
         body: SafeArea(
           child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
             children: <Widget>[
-              Center(
-                child: Column(
-                  children: <Widget>[
-                    const CircleAvatar(
-                      radius: 50.0,
-                      backgroundImage: AssetImage('images/avatar.jpeg'),
+              Column(
+                children: <Widget>[
+                  const CircleAvatar(
+                    radius: 50.0,
+                    backgroundImage: AssetImage('images/avatar.jpeg'),
+                  ),
+                  Text(
+                    'Samiul Hasan Sakib',
+                    style: GoogleFonts.pacifico(
+                      fontSize: 40.0,
+                      color: Colors.white,
+                      fontWeight: FontWeight.bold,
                     ),
-                    Text(
-                      'Samiul Hasan Sakib',
-                      style: GoogleFonts.pacifico(
-                        fontSize: 40.0,
-                        color: Colors.white,
-                        fontWeight: FontWeight.bold,
+                  ),
+                  Text(
+                    'FLUTTER DEVELOPER',
+                    style: GoogleFonts.roboto(
+                      fontSize: 20.0,
+                      color: Colors.teal.shade100,
+                      letterSpacing: 2.5,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  const SizedBox(
+                    height: 20.0,
+                    width: 150.0,
+                    child: Divider(
+                      color: Colors.tealAccent,
+                    ),
+                  ),
+                  Card(
+                    margin: const EdgeInsets.symmetric(vertical: 10.0, horizontal: 25.0),
+                    child: ListTile(
+                      leading: Icon(
+                        Icons.phone,
+                        color: Colors.teal,
                       ),
-                    ),
-                    Text(
-                      'FLUTTER DEVELOPER',
-                      style: GoogleFonts.roboto(
-                        fontSize: 20.0,
-                        color: Colors.teal.shade100,
-                        letterSpacing: 2.5,
-                        fontWeight: FontWeight.bold,
+                      title: Text(
+                        '+8801902962692',
+                        style: GoogleFonts.roboto(
+                          fontSize: 20.0,
+                          color: Colors.teal.shade900,
+                          letterSpacing: 2.5,
+                          fontWeight: FontWeight.bold,
+                        ),
                       ),
-                    ),
-                    const SizedBox(
-                      height: 20.0,
-                      width: 150.0,
-                      child: Divider(
-                        color: Colors.tealAccent,
+                    )
+                  ),
+                  Card(
+                    margin: const EdgeInsets.symmetric(vertical: 10.0, horizontal: 25.0),
+                    child: ListTile(
+                      leading: Icon(
+                        Icons.email,
+                        color: Colors.teal,
                       ),
-                    ),
-                    Card(
-                      margin: const EdgeInsets.symmetric(vertical: 10.0, horizontal: 25.0),
-                      child: ListTile(
-                        leading: Icon(
-                          Icons.phone,
-                          color: Colors.teal,
+                      title: Text(
+                        'samiulhasansakib@gmail.com',
+                        style: GoogleFonts.roboto(
+                          fontSize: 20.0,
+                          color: Colors.teal.shade900,
+                          letterSpacing: 2.5,
+                          fontWeight: FontWeight.bold,
                         ),
-                        title: Text(
-                          '+8801902962692',
-                          style: GoogleFonts.roboto(
-                            fontSize: 20.0,
-                            color: Colors.teal.shade900,
-                            letterSpacing: 2.5,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                      )
-                    ),
-                    Card(
-                      margin: const EdgeInsets.symmetric(vertical: 10.0, horizontal: 25.0),
-                      child: ListTile(
-                        leading: Icon(
-                          Icons.email,
-                          color: Colors.teal,
-                        ),
-                        title: Text(
-                          'samiulhasansakib@gmail.com',
-                          style: GoogleFonts.roboto(
-                            fontSize: 20.0,
-                            color: Colors.teal.shade900,
-                            letterSpacing: 2.5,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                      )
-                    ),
-
-                  ],
-                ),
+                      ),
+                    )
+                  ),
+              
+                ],
               ),
             ],
           ),
